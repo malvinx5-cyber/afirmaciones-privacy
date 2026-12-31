@@ -1,0 +1,2 @@
+# afirmaciones-privacy
+afirmaciones-privacy
